@@ -3,6 +3,7 @@ import cv2
 from ultralytics import YOLO
 import pandas as pd
 import time
+import math
 
 # =====================================================================
 # CONFIG 1: PENGATURAN HALAMAN UTAMA STREAMLIT
